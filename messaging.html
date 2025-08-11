@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messaging | Fashion Thoughts</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Navbar (consistent across all pages) -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <div class="nav-brand">
+          <div class="nav-logo">
+            <div class="logo-icon">
+              <div class="logo-shapes">
+                <div class="nav-shape nav-shape-1"></div>
+                <div class="nav-shape nav-shape-2"></div>
+                <div class="nav-shape nav-shape-3"></div>
+              </div>
+            </div>
+            <div class="logo-text">
+              <div class="logo-brand">Fashion<br>Thoughts</div>
+              <div class="logo-subtitle">Creative Network</div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-search">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search">
+        </div>
+      </div>
+      <div class="nav-center">
+        <a href="index.html" class="nav-item"><i class="fa fa-home"></i><span>Home</span></a>
+        <a href="network.html" class="nav-item"><i class="fa fa-users"></i><span>My Network</span></a>
+        <a href="jobs.html" class="nav-item"><i class="fa fa-briefcase"></i><span>Jobs</span></a>
+        <a href="messaging.html" class="nav-item active"><i class="fa fa-comment-dots"></i><span>Messaging</span></a>
+        <a href="notifications.html" class="nav-item"><i class="fa fa-bell"></i><span>Notifications</span></a>
+      </div>
+      <div class="nav-right">
+        <div class="nav-item nav-profile-dropdown">
+          <img src="avatar.jpg" alt="Me" class="user-avatar">
+          <span>Me <i class="fa fa-caret-down"></i></span>
+          <div class="profile-dropdown">
+            <div class="dropdown-profile-header">
+              <img src="avatar.jpg" alt="Me" class="user-avatar">
+              <div>
+                <div class="dropdown-profile-name">BHAVANI M <i class="fa fa-badge-check"></i></div>
+                <div class="dropdown-profile-title">Student at CMR College of Engineering & Technology</div>
+                <div class="dropdown-profile-location">Hyderabad, Telangana</div>
+                <a href="#" class="dropdown-profile-btn">View Profile</a>
+              </div>
+            </div>
+            <div class="dropdown-section">
+              <div class="dropdown-section-title">Account</div>
+              <a href="#" class="dropdown-link"><i class="fa fa-star"></i> Try Premium for ₹0</a>
+              <a href="#" class="dropdown-link">Settings & Privacy</a>
+              <a href="#" class="dropdown-link">Help</a>
+              <a href="#" class="dropdown-link">Language</a>
+            </div>
+            <div class="dropdown-section">
+              <div class="dropdown-section-title">Manage</div>
+              <a href="#" class="dropdown-link">Posts & Activity</a>
+              <a href="#" class="dropdown-link">Job Posting Account</a>
+            </div>
+            <a href="#" class="dropdown-link signout-link">Sign Out</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- Main Content -->
+  <div class="main-container messaging-main">
+    <aside class="messaging-sidebar">
+      <div class="messaging-tabs">
+        <button class="tab-btn active">Focused <i class="fa fa-caret-down"></i></button>
+        <button class="tab-btn">Jobs</button>
+        <button class="tab-btn">Unread</button>
+        <button class="tab-btn">My Connections</button>
+        <button class="tab-btn">InMail</button>
+        <button class="tab-btn">Starred</button>
+      </div>
+      <div class="messaging-search"><input type="text" placeholder="Search messages"></div>
+      <div class="messaging-list">
+        <div class="message-card active">
+          <div class="message-avatar"><img src="company1.png" alt="Fateh Education"></div>
+          <div class="message-info">
+            <div class="message-title">Fateh Education <span class="message-meta">Jul 26</span></div>
+            <div class="message-preview">Sponsored<br>UK/Ireland...</div>
+          </div>
+        </div>
+        <div class="message-card">
+          <div class="message-avatar"><img src="avatar2.jpg" alt="Ruhika Manyam"></div>
+          <div class="message-info">
+            <div class="message-title">Ruhika Manyam <span class="message-meta">Apr 7</span></div>
+            <div class="message-preview">Ruhika sent a post</div>
+          </div>
+        </div>
+        <!-- Add more sample messages as needed -->
+      </div>
+    </aside>
+    <main class="messaging-center">
+      <div class="messaging-header">
+        <div class="messaging-title">Fateh Education</div>
+        <div class="messaging-actions">
+          <button class="messaging-action"><i class="fa fa-ellipsis-h"></i></button>
+          <button class="messaging-action"><i class="fa fa-edit"></i></button>
+        </div>
+      </div>
+      <div class="messaging-content">
+        <div class="messaging-message">
+          40000+ students have already conquered their dream and you could be the next.<br><br>
+          We will assist you with course/university selection, and admission to visa processing. Click the link below to learn more.
+        </div>
+        <div class="messaging-actions-row">
+          <button class="messaging-btn">Check my eligibility</button>
+          <button class="messaging-btn">Learn More</button>
+          <button class="messaging-btn">Not interested</button>
+        </div>
+      </div>
+    </main>
+    <aside class="messaging-right">
+      <div class="ad-card promoted">
+        <img src="ad-aramco.png" alt="aramco" class="ad-img">
+        <div class="ad-content">
+          <div class="ad-title">aramco</div>
+          <div class="ad-desc">BHAVANI, grow your career by following aramco<br><span class="ad-meta">Visit the company page for aramco!</span></div>
+          <a href="#" class="ad-action">Follow</a>
+        </div>
+        <span class="ad-promoted">Promoted</span>
+      </div>
+    </aside>
+  </div>
+  <!-- Messaging Widget (bottom) -->
+  <div class="messaging-widget">
+    <div class="widget-header"><img src="avatar.jpg" class="user-avatar"> Messaging <i class="fa fa-chevron-up"></i></div>
+    <div class="widget-body">You have no new messages.</div>
+  </div>
+</body>
+</html>

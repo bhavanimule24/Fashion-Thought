@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Picker - Fashion Thoughts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f3f2ef;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Modal Overlay */
+        .media-picker-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            animation: fadeIn 0.3s ease;
+        }
+
+        /* Modal Container */
+        .media-picker-modal {
+            background: white;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 400px;
+            max-height: 90vh;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            animation: slideUp 0.3s ease;
+        }
+
+        /* Modal Header */
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 24px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .modal-title {
+            color: #191919;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            color: #666;
+            font-size: 20px;
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .close-btn:hover {
+            background: #f3f2ef;
+            color: #191919;
+        }
+
+        /* Media Options */
+        .media-options {
+            padding: 24px;
+        }
+
+        .media-option {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px;
+            border: none;
+            background: none;
+            width: 100%;
+            text-align: left;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+            margin-bottom: 8px;
+        }
+
+        .media-option:hover {
+            background: #f3f2ef;
+        }
+
+        .media-option i {
+            font-size: 24px;
+            width: 32px;
+            text-align: center;
+        }
+
+        .media-option-text {
+            flex: 1;
+        }
+
+        .media-option-title {
+            font-size: 16px;
+            font-weight: 500;
+            color: #191919;
+            margin-bottom: 2px;
+        }
+
+        .media-option-subtitle {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Hidden File Input */
+        .hidden-file-input {
+            display: none;
+        }
+
+        /* Preview Section */
+        .preview-section {
+            display: none;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .preview-section.active {
+            display: block;
+        }
+
+        .preview-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 8px;
+            object-fit: cover;
+            margin-bottom: 16px;
+            border: 2px solid #e0e0e0;
+        }
+
+        .preview-actions {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .preview-btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .preview-btn.primary {
+            background: #0a66c2;
+            color: white;
+        }
+
+        .preview-btn.primary:hover {
+            background: #084482;
+        }
+
+        .preview-btn.secondary {
+            background: #f3f2ef;
+            color: #191919;
+        }
+
+        .preview-btn.secondary:hover {
+            background: #e0e0e0;
+        }
+
+        /* Post Upload Section */
+        .post-upload-section {
+            display: none;
+            padding: 24px;
+        }
+
+        .post-upload-section.active {
+            display: block;
+        }
+
+        .caption-input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 14px;
+            margin-bottom: 16px;
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .caption-input:focus {
+            outline: none;
+            border-color: #0a66c2;
+        }
+
+        .post-btn {
+            width: 100%;
+            padding: 12px;
+            background: #0a66c2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .post-btn:hover {
+            background: #084482;
+        }
+
+        .post-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            .media-picker-modal {
+                width: 95%;
+                margin: 10px;
+            }
+
+            .media-option {
+                padding: 12px;
+            }
+
+            .media-option i {
+                font-size: 20px;
+                width: 28px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="media-picker-overlay">
+        <div class="media-picker-modal">
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h2 class="modal-title">Add media</h2>
+                <button class="close-btn" onclick="closeMediaPicker()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Media Options -->
+            <div class="media-options" id="mediaOptions">
+                <button class="media-option" onclick="openCamera()">
+                    <i class="fas fa-camera" style="color: #0a66c2;"></i>
+                    <div class="media-option-text">
+                        <div class="media-option-title">Take a photo</div>
+                        <div class="media-option-subtitle">Use your camera</div>
+                    </div>
+                </button>
+
+                <button class="media-option" onclick="openGallery()">
+                    <i class="fas fa-images" style="color: #00a651;"></i>
+                    <div class="media-option-text">
+                        <div class="media-option-title">Choose from gallery</div>
+                        <div class="media-option-subtitle">Select from your photos</div>
+                    </div>
+                </button>
+
+                <button class="media-option" onclick="openFileBrowser()">
+                    <i class="fas fa-folder-open" style="color: #ff6b35;"></i>
+                    <div class="media-option-text">
+                        <div class="media-option-title">Browse files</div>
+                        <div class="media-option-subtitle">Select from device storage</div>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Preview Section -->
+            <div class="preview-section" id="previewSection">
+                <img id="previewImage" class="preview-image" alt="Preview">
+                <div class="preview-actions">
+                    <button class="preview-btn secondary" onclick="retakePhoto()">
+                        <i class="fas fa-redo"></i> Retake
+                    </button>
+                    <button class="preview-btn primary" onclick="savePhoto()">
+                        <i class="fas fa-check"></i> Save
+                    </button>
+                </div>
+            </div>
+
+            <!-- Post Upload Section -->
+            <div class="post-upload-section" id="postUploadSection">
+                <img id="postPreviewImage" class="preview-image" alt="Post Preview">
+                <textarea 
+                    class="caption-input" 
+                    placeholder="What's on your mind?"
+                    id="captionInput"
+                ></textarea>
+                <button class="post-btn" onclick="publishPost()">
+                    <i class="fas fa-paper-plane"></i> Post
+                </button>
+            </div>
+
+            <!-- Hidden File Inputs -->
+            <input type="file" id="cameraInput" class="hidden-file-input" accept="image/*" capture="environment">
+            <input type="file" id="galleryInput" class="hidden-file-input" accept="image/*,video/*">
+            <input type="file" id="fileInput" class="hidden-file-input" accept="image/*,video/*">
+        </div>
+    </div>
+
+    <script>
+        let currentMode = 'profile'; // 'profile' or 'post'
+        let selectedFile = null;
+
+        function closeMediaPicker() {
+            const modal = document.querySelector('.media-picker-overlay');
+            modal.style.animation = 'fadeOut 0.3s ease';
+            setTimeout(() => {
+                modal.style.display = 'none';
+            }, 300);
+        }
+
+        function openCamera() {
+            document.getElementById('cameraInput').click();
+        }
+
+        function openGallery() {
+            document.getElementById('galleryInput').click();
+        }
+
+        function openFileBrowser() {
+            document.getElementById('fileInput').click();
+        }
+
+        function retakePhoto() {
+            showMediaOptions();
+        }
+
+        function savePhoto() {
+            if (currentMode === 'profile') {
+                console.log('Profile photo saved:', selectedFile);
+                // Add your profile photo save logic here
+                closeMediaPicker();
+            } else {
+                showPostUpload();
+            }
+        }
+
+        function showMediaOptions() {
+            document.getElementById('mediaOptions').style.display = 'block';
+            document.getElementById('previewSection').classList.remove('active');
+            document.getElementById('postUploadSection').classList.remove('active');
+        }
+
+        function showPreview(file) {
+            selectedFile = file;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('previewImage').src = e.target.result;
+                document.getElementById('postPreviewImage').src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+
+            document.getElementById('mediaOptions').style.display = 'none';
+            document.getElementById('previewSection').classList.add('active');
+        }
+
+        function showPostUpload() {
+            document.getElementById('previewSection').classList.remove('active');
+            document.getElementById('postUploadSection').classList.add('active');
+        }
+
+        function publishPost() {
+            const caption = document.getElementById('captionInput').value;
+            console.log('Post published:', { file: selectedFile, caption });
+            // Add your post publishing logic here
+            closeMediaPicker();
+        }
+
+        // File input event listeners
+        document.getElementById('cameraInput').addEventListener('change', function(e) {
+            if (e.target.files.length > 0) {
+                showPreview(e.target.files[0]);
+            }
+        });
+
+        document.getElementById('galleryInput').addEventListener('change', function(e) {
+            if (e.target.files.length > 0) {
+                showPreview(e.target.files[0]);
+            }
+        });
+
+        document.getElementById('fileInput').addEventListener('change', function(e) {
+            if (e.target.files.length > 0) {
+                showPreview(e.target.files[0]);
+            }
+        });
+
+        // Close modal when clicking outside
+        document.querySelector('.media-picker-overlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeMediaPicker();
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeMediaPicker();
+            }
+        });
+
+        // Function to open media picker in different modes
+        function openMediaPicker(mode = 'profile') {
+            currentMode = mode;
+            const modal = document.querySelector('.media-picker-overlay');
+            modal.style.display = 'flex';
+            showMediaOptions();
+        }
+
+        // Expose function globally
+        window.openMediaPicker = openMediaPicker;
+    </script>
+</body>
+</html> 

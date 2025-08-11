@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs - Fashion Thoughts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="nav-brand">
+                    <div class="nav-logo">
+                        <div class="logo-icon">
+                            <div class="logo-shapes">
+                                <div class="nav-shape nav-shape-1"></div>
+                                <div class="nav-shape nav-shape-2"></div>
+                                <div class="nav-shape nav-shape-3"></div>
+                            </div>
+                        </div>
+                        <div class="logo-text">
+                            <div class="logo-brand">Fashion<br>Thoughts</div>
+                            <div class="logo-subtitle">Creative Network</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Describe the job you want" id="searchInput">
+                </div>
+            </div>
+            <div class="nav-center">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="network.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>My Network</span>
+                </a>
+                <a href="jobs.html" class="nav-item active">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Jobs</span>
+                </a>
+                <a href="messaging.html" class="nav-item">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Messaging</span>
+                </a>
+                <a href="notifications.html" class="nav-item">
+                    <i class="fas fa-bell"></i>
+                    <span>Notifications</span>
+                </a>
+            </div>
+            <div class="nav-right">
+                <div class="nav-item nav-profile-dropdown">
+                    <img src="avatar.jpg" alt="Me" class="user-avatar">
+                    <span>Me <i class="fas fa-caret-down"></i></span>
+                    <div class="profile-dropdown">
+                        <div class="dropdown-profile-header">
+                            <img src="avatar.jpg" alt="Me" class="user-avatar">
+                            <div>
+                                <div class="dropdown-profile-name">BHAVANI M <i class="fas fa-badge-check"></i></div>
+                                <div class="dropdown-profile-title">Student at CMR College of Engineering & Technology</div>
+                                <div class="dropdown-profile-location">Hyderabad, Telangana</div>
+                                <a href="#" class="dropdown-profile-btn">View Profile</a>
+                            </div>
+                        </div>
+                        <div class="dropdown-section">
+                            <div class="dropdown-section-title">Account</div>
+                            <a href="#" class="dropdown-link"><i class="fas fa-star"></i> Try Premium for ₹0</a>
+                            <a href="#" class="dropdown-link">Settings & Privacy</a>
+                            <a href="#" class="dropdown-link">Help</a>
+                            <a href="#" class="dropdown-link">Language</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <div class="dropdown-section-title">Manage</div>
+                            <a href="#" class="dropdown-link">Posts & Activity</a>
+                            <a href="#" class="dropdown-link">Job Posting Account</a>
+                        </div>
+                        <a href="#" class="dropdown-link signout-link">Sign Out</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-th"></i>
+                    <span>For Business</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="premium-promo">
+                    <i class="fas fa-crown"></i>
+                    <span>Try Premium for ₹0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="jobs-main-bg">
+        <div class="jobs-main-flex">
+            <!-- Left Sidebar -->
+            <aside class="jobs-sidebar-fixed">
+                <div class="jobs-profile-card">
+                    <div class="jobs-profile-bg">
+                        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=100&fit=crop" alt="Background">
+                    </div>
+                    <div class="jobs-profile-content">
+                        <img class="jobs-profile-avatar" src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=120&h=120&fit=crop&crop=face" alt="BHAVANI M">
+                        <div class="jobs-profile-info">
+                            <h3>BHAVANI M <i class="fas fa-check-circle verified-badge"></i></h3>
+                            <div class="jobs-profile-title">Student at CMR College of Engineering & Technology</div>
+                            <div class="jobs-profile-location">Hyderabad, Telangana</div>
+                            <div class="jobs-profile-company">
+                                <img src="https://via.placeholder.com/24x24/ffd700/000000?text=CMR" alt="CMR Logo" class="jobs-profile-company-logo">
+                                CMR College of Engineering & Technology
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="jobs-sidebar-card">
+                    <div class="sidebar-link"><i class="fas fa-sliders-h"></i> Preferences</div>
+                    <div class="sidebar-link"><i class="fas fa-bookmark"></i> My jobs</div>
+                    <div class="sidebar-link"><i class="fas fa-file-alt"></i> Interview prep</div>
+                </div>
+            </aside>
+            <!-- Main Job Feed -->
+            <section class="jobs-main-center">
+                <div class="jobs-top-picks-header">
+                    <h2>Top job picks for you</h2>
+                    <div class="jobs-top-picks-desc">Based on your profile, preferences, and activity like applies, searches, and saves</div>
+                </div>
+                <div class="jobs-list-centered">
+                    <div class="job-offer-card">
+                        <div class="job-offer">
+                            <div class="job-offer-logo"><img src="https://via.placeholder.com/48x48/6366f1/ffffff?text=P" alt="Plume Design"></div>
+                            <div class="job-offer-info">
+                                <a href="#" class="job-offer-title">Internship <i class="fas fa-shield-alt job-shield-icon"></i></a>
+                                <div class="job-offer-company">Plume Design, Inc. · Hyderabad, Telangana, India</div>
+                                <div class="job-offer-meta"><span class="job-offer-badge promoted">Promoted</span></div>
+                            </div>
+                            <button class="job-offer-dismiss">&times;</button>
+                        </div>
+                    </div>
+                    <div class="job-offer-card">
+                        <div class="job-offer">
+                            <div class="job-offer-logo"><img src="https://via.placeholder.com/48x48/ffd700/000000?text=K" alt="KreateCube"></div>
+                            <div class="job-offer-info">
+                                <a href="#" class="job-offer-title">Intern or Fresher Architect</a>
+                                <div class="job-offer-company">KreateCube · Hyderabad, Telangana, India (On-site)</div>
+                                <div class="job-offer-meta"><span class="job-offer-badge">2 months ago</span></div>
+                            </div>
+                            <button class="job-offer-dismiss">&times;</button>
+                        </div>
+                    </div>
+                    <div class="job-offer-card">
+                        <div class="job-offer">
+                            <div class="job-offer-logo"><img src="https://via.placeholder.com/48x48/dc2626/ffffff?text=M" alt="Maini Consulting"></div>
+                            <div class="job-offer-info">
+                                <a href="#" class="job-offer-title">Fresher Internship Training Program 2025</a>
+                                <div class="job-offer-company">Maini Consulting · Hyderabad, Telangana, India (On-site)</div>
+                                <div class="job-offer-meta">
+                                    <div class="job-offer-review-time">Company review time is typically 1 week <i class="fas fa-check-circle verified-badge"></i></div>
+                                    <span class="job-offer-badge promoted">Promoted · in Easy Apply <i class="fab fa-linkedin linkedin-icon"></i></span>
+                                </div>
+                            </div>
+                            <button class="job-offer-dismiss">&times;</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="jobs-show-all">
+                    <a href="#">Show all <span>&rarr;</span></a>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- Messaging Widget (bottom) -->
+    <div class="messaging-widget">
+        <div class="widget-header">
+            <div class="widget-avatar-container">
+                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=40&h=40&fit=crop&crop=face" class="user-avatar">
+                <div class="online-status"></div>
+            </div>
+            <span>Messaging</span>
+            <div class="widget-actions">
+                <i class="fas fa-ellipsis-h"></i>
+                <i class="fas fa-pencil"></i>
+                <i class="fas fa-chevron-up"></i>
+            </div>
+        </div>
+        <div class="widget-body">You have no new messages.</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

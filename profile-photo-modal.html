@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Photo Modal - Fashion Thoughts</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f3f2ef;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Modal Overlay */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        /* Modal Container */
+        .profile-photo-modal {
+            background: #191919;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 500px;
+            max-height: 90vh;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Modal Header */
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 24px;
+            border-bottom: 1px solid #333;
+        }
+
+        .modal-title {
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            color: #ccc;
+            font-size: 20px;
+            cursor: pointer;
+            padding: 4px;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+        }
+
+        .close-btn:hover {
+            background: #333;
+            color: white;
+        }
+
+        /* Profile Photo Section */
+        .profile-photo-section {
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        .profile-photo-large {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 24px;
+            border: 4px solid #333;
+        }
+
+        /* Visibility Settings */
+        .visibility-section {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 32px;
+        }
+
+        .visibility-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: #333;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .visibility-btn:hover {
+            background: #444;
+        }
+
+        .visibility-btn i {
+            font-size: 16px;
+        }
+
+        /* Action Buttons */
+        .action-buttons {
+            display: flex;
+            justify-content: space-around;
+            padding: 0 24px 24px;
+            gap: 16px;
+        }
+
+        .action-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            background: none;
+            border: none;
+            color: #ccc;
+            cursor: pointer;
+            padding: 12px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            min-width: 80px;
+        }
+
+        .action-btn:hover {
+            background: #333;
+            color: white;
+        }
+
+        .action-btn i {
+            font-size: 20px;
+        }
+
+        .action-btn span {
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            .profile-photo-modal {
+                width: 95%;
+                margin: 10px;
+            }
+
+            .profile-photo-large {
+                width: 150px;
+                height: 150px;
+            }
+
+            .action-buttons {
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            .action-btn {
+                min-width: 70px;
+            }
+        }
+
+        /* Animation */
+        .modal-overlay {
+            animation: fadeIn 0.3s ease;
+        }
+
+        .profile-photo-modal {
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="modal-overlay">
+        <div class="profile-photo-modal">
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h2 class="modal-title">Profile photo</h2>
+                <button class="close-btn" onclick="closeModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Profile Photo Section -->
+            <div class="profile-photo-section">
+                <img 
+                    src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&crop=face" 
+                    alt="Profile Photo" 
+                    class="profile-photo-large"
+                >
+                
+                <!-- Visibility Settings -->
+                <div class="visibility-section">
+                    <button class="visibility-btn">
+                        <i class="fas fa-eye"></i>
+                        <span>Anyone</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="action-btn">
+                    <i class="fas fa-pencil"></i>
+                    <span>Edit</span>
+                </button>
+                <button class="action-btn">
+                    <i class="fas fa-camera"></i>
+                    <span>Update photo</span>
+                </button>
+                <button class="action-btn">
+                    <i class="fas fa-image"></i>
+                    <span>Frames</span>
+                </button>
+                <button class="action-btn">
+                    <i class="fas fa-trash"></i>
+                    <span>Delete</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function closeModal() {
+            const modal = document.querySelector('.modal-overlay');
+            modal.style.animation = 'fadeOut 0.3s ease';
+            setTimeout(() => {
+                modal.style.display = 'none';
+            }, 300);
+        }
+
+        // Close modal when clicking outside
+        document.querySelector('.modal-overlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+
+        // Add click handlers for action buttons
+        document.querySelectorAll('.action-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const action = this.querySelector('span').textContent;
+                console.log(`Action clicked: ${action}`);
+                // Add your action logic here
+            });
+        });
+
+        // Add click handler for visibility button
+        document.querySelector('.visibility-btn').addEventListener('click', function() {
+            console.log('Visibility settings clicked');
+            // Add your visibility logic here
+        });
+    </script>
+</body>
+</html> 

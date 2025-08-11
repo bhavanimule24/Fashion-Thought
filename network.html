@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Network - Fashion Thoughts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="nav-brand">
+                    <div class="nav-logo">
+                        <div class="logo-icon">
+                            <div class="logo-shapes">
+                                <div class="nav-shape nav-shape-1"></div>
+                                <div class="nav-shape nav-shape-2"></div>
+                                <div class="nav-shape nav-shape-3"></div>
+                            </div>
+                        </div>
+                        <div class="logo-text">
+                            <div class="logo-brand">Fashion<br>Thoughts</div>
+                            <div class="logo-subtitle">Creative Network</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search" id="searchInput">
+                </div>
+            </div>
+            
+            <div class="nav-center">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="network.html" class="nav-item active">
+                    <i class="fas fa-users"></i>
+                    <span>My Network</span>
+                </a>
+                <a href="jobs.html" class="nav-item">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Jobs</span>
+                </a>
+                <a href="messaging.html" class="nav-item">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Messaging</span>
+                </a>
+                <a href="notifications.html" class="nav-item">
+                    <i class="fas fa-bell"></i>
+                    <span>Notifications</span>
+                </a>
+            </div>
+            
+            <div class="nav-right">
+                <div class="nav-item nav-profile-dropdown">
+                    <img src="avatar.jpg" alt="Me" class="user-avatar">
+                    <span>Me <i class="fas fa-caret-down"></i></span>
+                    <div class="profile-dropdown">
+                        <div class="dropdown-profile-header">
+                            <img src="avatar.jpg" alt="Me" class="user-avatar">
+                            <div>
+                                <div class="dropdown-profile-name">BHAVANI M <i class="fas fa-badge-check"></i></div>
+                                <div class="dropdown-profile-title">Student at CMR College of Engineering & Technology</div>
+                                <div class="dropdown-profile-location">Hyderabad, Telangana</div>
+                                <a href="#" class="dropdown-profile-btn">View Profile</a>
+                            </div>
+                        </div>
+                        <div class="dropdown-section">
+                            <div class="dropdown-section-title">Account</div>
+                            <a href="#" class="dropdown-link"><i class="fas fa-star"></i> Try Premium for ₹0</a>
+                            <a href="#" class="dropdown-link">Settings & Privacy</a>
+                            <a href="#" class="dropdown-link">Help</a>
+                            <a href="#" class="dropdown-link">Language</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <div class="dropdown-section-title">Manage</div>
+                            <a href="#" class="dropdown-link">Posts & Activity</a>
+                            <a href="#" class="dropdown-link">Job Posting Account</a>
+                        </div>
+                        <a href="#" class="dropdown-link signout-link">Sign Out</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-th"></i>
+                    <span>For Business</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="premium-promo">
+                    <i class="fas fa-crown"></i>
+                    <span>Try Premium for ₹0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar left-sidebar">
+            <div class="profile-card">
+                <div class="profile-bg"></div>
+                <div class="profile-info">
+                    <img src="https://via.placeholder.com/72x72/6366f1/ffffff?text=U" alt="Profile" class="profile-avatar">
+                    <h3>John Designer</h3>
+                    <p>Fashion Designer at Style Studio</p>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> Mumbai, India</p>
+                </div>
+                <div class="company-logo">
+                    <img src="https://via.placeholder.com/48x48/6366f1/ffffff?text=SS" alt="Company">
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Profile viewers</h4>
+                <p>Discover who viewed your profile</p>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Sales Navigator</h4>
+                <p>Get unlimited access to people and insights</p>
+                <button class="promo-btn">Try for free</button>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Saved items</h4>
+                <p>Keep track of your saved items</p>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Groups</h4>
+                <p>Stay updated with your groups</p>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Newsletters</h4>
+                <p>Stay informed with newsletters</p>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Events</h4>
+                <p>Discover and join events</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Network Header -->
+            <div class="network-header">
+                <h1>My Network</h1>
+                <div class="network-stats">
+                    <span><strong>1,247</strong> connections</span>
+                    <span><strong>89</strong> pending invitations</span>
+                </div>
+            </div>
+
+            <!-- Network Tabs -->
+            <div class="network-tabs">
+                <button class="tab-btn active" data-tab="connections">Connections</button>
+                <button class="tab-btn" data-tab="invitations">Invitations</button>
+                <button class="tab-btn" data-tab="suggestions">People you may know</button>
+            </div>
+
+            <!-- Network Content -->
+            <div class="network-content">
+                <!-- Connections Tab -->
+                <div class="tab-content active" id="connections">
+                    <div class="connections-grid" id="connectionsGrid">
+                        <!-- Connections will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Invitations Tab -->
+                <div class="tab-content" id="invitations">
+                    <div class="invitations-list" id="invitationsList">
+                        <!-- Invitations will be loaded here -->
+                    </div>
+                </div>
+
+                <!-- Suggestions Tab -->
+                <div class="tab-content" id="suggestions">
+                    <div class="suggestions-grid" id="suggestionsGrid">
+                        <!-- Suggestions will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="sidebar right-sidebar">
+            <div class="sidebar-section">
+                <h4>Fashion Thoughts News</h4>
+                <div class="news-list">
+                    <div class="news-item">
+                        <h5>Top fashion trends for 2024</h5>
+                        <p>2 hours ago • 1,234 readers</p>
+                    </div>
+                    <div class="news-item">
+                        <h5>Sustainable fashion gaining momentum</h5>
+                        <p>4 hours ago • 856 readers</p>
+                    </div>
+                    <div class="news-item">
+                        <h5>New textile innovations</h5>
+                        <p>6 hours ago • 567 readers</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h4>Today's Puzzles</h4>
+                <div class="puzzle-list">
+                    <div class="puzzle-item">
+                        <span>Design Challenge</span>
+                        <small>Solve today's fashion puzzle</small>
+                    </div>
+                    <div class="puzzle-item">
+                        <span>Color Theory Quiz</span>
+                        <small>Test your color knowledge</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="ad-section">
+                    <div class="ad-card">
+                        <h4>World First Ad</h4>
+                        <p>Promote your fashion brand globally</p>
+                        <button class="ad-btn">Learn more</button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Floating Messaging Widget -->
+    <div class="messaging-widget">
+        <div class="widget-header">
+            <h4>Messaging</h4>
+            <button class="widget-toggle">
+                <i class="fas fa-chevron-up"></i>
+            </button>
+        </div>
+        <div class="widget-actions">
+            <button class="widget-action">
+                <i class="fas fa-edit"></i>
+                <span>New message</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Sign In</h2>
+                <button class="modal-close" id="closeAuthModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="authForm">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Sign In</button>
+                </form>
+                <p class="auth-switch">
+                    Don't have an account? <a href="#" id="switchToRegister">Sign Up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="network.js"></script>
+</body>
+</html> 

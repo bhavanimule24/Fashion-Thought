@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Thoughts - Professional Social Network for Creative Minds</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="nav-brand">
+                    <div class="nav-logo">
+                        <div class="logo-icon">
+                            <div class="logo-shapes">
+                                <div class="nav-shape nav-shape-1"></div>
+                                <div class="nav-shape nav-shape-2"></div>
+                                <div class="nav-shape nav-shape-3"></div>
+                            </div>
+                        </div>
+                        <div class="logo-text">
+                            <div class="logo-brand">Fashion<br>Thoughts</div>
+                            <div class="logo-subtitle">Creative Network</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search" id="searchInput">
+                </div>
+            </div>
+            
+            <div class="nav-center">
+                <a href="index.html" class="nav-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="network.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>My Network</span>
+                </a>
+                <a href="jobs.html" class="nav-item">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Jobs</span>
+                </a>
+                <a href="messaging.html" class="nav-item">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Messaging</span>
+                </a>
+                <a href="notifications.html" class="nav-item">
+                    <i class="fas fa-bell"></i>
+                    <span>Notifications</span>
+                </a>
+            </div>
+            
+            <div class="nav-right">
+                <div class="nav-item nav-profile-dropdown">
+                    <img src="avatar.jpg" alt="Me" class="user-avatar">
+                    <span>Me <i class="fas fa-caret-down"></i></span>
+                    <div class="profile-dropdown">
+                        <div class="dropdown-profile-header">
+                            <img src="avatar.jpg" alt="Me" class="user-avatar">
+                            <div>
+                                <div class="dropdown-profile-name">BHAVANI M <i class="fas fa-badge-check"></i></div>
+                                <div class="dropdown-profile-title">Student at CMR College of Engineering & Technology</div>
+                                <div class="dropdown-profile-location">Hyderabad, Telangana</div>
+                                <a href="#" class="dropdown-profile-btn">View Profile</a>
+                            </div>
+                        </div>
+                        <div class="dropdown-section">
+                            <div class="dropdown-section-title">Account</div>
+                            <a href="#" class="dropdown-link"><i class="fas fa-star"></i> Try Premium for ₹0</a>
+                            <a href="#" class="dropdown-link">Settings & Privacy</a>
+                            <a href="#" class="dropdown-link">Help</a>
+                            <a href="#" class="dropdown-link">Language</a>
+                        </div>
+                        <div class="dropdown-section">
+                            <div class="dropdown-section-title">Manage</div>
+                            <a href="#" class="dropdown-link">Posts & Activity</a>
+                            <a href="#" class="dropdown-link">Job Posting Account</a>
+                        </div>
+                        <a href="#" class="dropdown-link signout-link">Sign Out</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <i class="fas fa-th"></i>
+                    <span>For Business</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="premium-promo">
+                    <i class="fas fa-crown"></i>
+                    <span>Try Premium for ₹0</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar left-sidebar">
+            <!-- User Profile Card -->
+            <div class="profile-card">
+                <div class="profile-bg">
+                    <img src="https://via.placeholder.com/300x100/6366f1/ffffff?text=Background" alt="Background">
+                </div>
+                <div class="profile-info">
+                    <img src="https://via.placeholder.com/72x72/6366f1/ffffff?text=U" alt="Profile" class="profile-avatar">
+                    <h3>John Designer</h3>
+                    <p class="profession">Fashion Designer at Creative Studio</p>
+                    <p class="location">New York, NY</p>
+                    <div class="company-logo">
+                        <img src="https://via.placeholder.com/20x20/6366f1/ffffff?text=C" alt="Company">
+                        <span>Creative Studio</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Viewers -->
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <span>Profile viewers</span>
+                    <span class="count">10</span>
+                </div>
+                <p class="section-subtitle">View all analytics</p>
+            </div>
+
+            <!-- Sales Nav Promotion -->
+            <div class="sidebar-section promo-section">
+                <h4>Build better client relationships</h4>
+                <button class="promo-btn">
+                    <i class="fas fa-crown"></i>
+                    Try Sales Nav for ₹0
+                </button>
+            </div>
+
+            <!-- Saved Items -->
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <i class="fas fa-bookmark"></i>
+                    <span>Saved items</span>
+                </div>
+            </div>
+
+            <!-- Additional Links -->
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <i class="fas fa-users"></i>
+                    <span>Groups</span>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Newsletters</span>
+                </div>
+            </div>
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <i class="fas fa-calendar"></i>
+                    <span>Events</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Feed -->
+        <main class="main-feed">
+            <!-- Premium Promotion Banner -->
+            <div class="premium-banner">
+                <div class="banner-content">
+                    <h3>The average career is 42 years.</h3>
+                    <p>Invest in your long-term growth with Premium.</p>
+                    <button class="premium-btn">
+                        <i class="fas fa-crown"></i>
+                        Try Premium for $0
+                    </button>
+                    <p class="banner-subtitle">1-month free trial. Cancel anytime.</p>
+                </div>
+                <div class="banner-avatar">
+                    <img src="https://via.placeholder.com/60x60/6366f1/ffffff?text=U" alt="User">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <button class="close-banner">&times;</button>
+            </div>
+
+            <!-- Create Post Section -->
+            <div class="create-post-section">
+                <div class="post-input">
+                    <img src="https://via.placeholder.com/48x48/6366f1/ffffff?text=U" alt="User" class="user-avatar">
+                    <input type="text" placeholder="Start a post" id="startPostInput">
+                </div>
+                <div class="post-actions">
+                    <button class="post-action-btn" onclick="openMediaPickerForPost()">
+                        <i class="fas fa-video"></i>
+                        <span>Video</span>
+                    </button>
+                    <button class="post-action-btn" onclick="openMediaPickerForPost()">
+                        <i class="fas fa-image"></i>
+                        <span>Photo</span>
+                    </button>
+                    <button class="post-action-btn">
+                        <i class="fas fa-edit"></i>
+                        <span>Write article</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sort Options -->
+            <div class="sort-section">
+                <select class="sort-select">
+                    <option>Sort by: Top</option>
+                    <option>Sort by: Recent</option>
+                    <option>Sort by: Popular</option>
+                </select>
+            </div>
+
+            <!-- Posts Feed -->
+            <div class="posts-container" id="postsContainer">
+                <!-- Posts will be dynamically loaded here -->
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="sidebar right-sidebar">
+            <!-- LinkedIn News -->
+            <div class="sidebar-section">
+                <div class="section-header">
+                    <h4>Fashion Thoughts News</h4>
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <div class="news-list">
+                    <div class="news-item">
+                        <span class="news-title">Paris Fashion Week Highlights</span>
+                        <span class="news-meta">4h ago • 3,851 readers</span>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-title">Sustainable Fashion Trends</span>
+                        <span class="news-meta">3h ago • 509 readers</span>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-title">Designers Rethink Career Paths</span>
+                        <span class="news-meta">3h ago • 298 readers</span>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-title">Fashion Industry Pay Hikes</span>
+                        <span class="news-meta">3h ago • 210 readers</span>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-title">Japanese VCs Eye Fashion Startups</span>
+                        <span class="news-meta">4h ago • 201 readers</span>
+                    </div>
+                </div>
+                <button class="show-more-btn">
+                    Show more <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+
+            <!-- Today's Puzzles -->
+            <div class="sidebar-section">
+                <h4>Today's puzzles</h4>
+                <div class="puzzle-list">
+                    <div class="puzzle-item">
+                        <span class="puzzle-name">Style #140</span>
+                        <span class="puzzle-desc">Complete the look</span>
+                    </div>
+                    <div class="puzzle-item">
+                        <span class="puzzle-name">Design</span>
+                        <span class="puzzle-desc">Harmony</span>
+                    </div>
+                    <div class="puzzle-item">
+                        <span class="puzzle-name">Fashion</span>
+                        <span class="puzzle-desc">Crown e</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- World First Ad -->
+            <div class="sidebar-section ad-section">
+                <div class="ad-card">
+                    <span>World First</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Floating Messaging Widget -->
+    <div class="messaging-widget">
+        <div class="widget-header">
+            <i class="fas fa-comment-dots"></i>
+            <img src="https://via.placeholder.com/32x32/6366f1/ffffff?text=U" alt="User" class="user-avatar">
+            <span>Messaging</span>
+        </div>
+        <div class="widget-actions">
+            <i class="fas fa-ellipsis-h"></i>
+            <i class="fas fa-external-link-alt"></i>
+            <i class="fas fa-chevron-up"></i>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <!-- Login/Register Modal -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Welcome to Fashion Thoughts</h2>
+                <button class="close-btn" id="closeAuthModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="auth-tabs">
+                    <button class="tab-btn active" data-tab="login">Login</button>
+                    <button class="tab-btn" data-tab="register">Register</button>
+                </div>
+                
+                <form id="loginForm" class="auth-form active">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <button type="submit" class="auth-btn">Login</button>
+                </form>
+                
+                <form id="registerForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="registerName">Full Name</label>
+                        <input type="text" id="registerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerEmail">Email</label>
+                        <input type="email" id="registerEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerProfession">Profession</label>
+                        <select id="registerProfession" required>
+                            <option value="">Select your profession</option>
+                            <option value="fashion-designer">Fashion Designer</option>
+                            <option value="interior-designer">Interior Designer</option>
+                            <option value="architect">Architect</option>
+                            <option value="model">Model</option>
+                            <option value="photographer">Photographer</option>
+                            <option value="stylist">Stylist</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Password</label>
+                        <input type="password" id="registerPassword" required>
+                    </div>
+                    <button type="submit" class="auth-btn">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Post Modal -->
+    <div class="modal" id="createPostModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create New Post</h2>
+                <button class="close-btn" id="closePostModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="createPostForm">
+                    <div class="form-group">
+                        <label for="postContent">What's on your mind?</label>
+                        <textarea id="postContent" placeholder="Share your creative thoughts, projects, or inspiration..." rows="4"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="postMedia">Add Media (Optional)</label>
+                        <input type="file" id="postMedia" accept="image/*,video/*">
+                        <div class="media-preview" id="mediaPreview"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="postTags">Tags (Optional)</label>
+                        <input type="text" id="postTags" placeholder="fashion, design, inspiration">
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="cancel-btn" id="cancelPost">Cancel</button>
+                        <button type="submit" class="post-btn">Post</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- User Profile Modal -->
+    <div class="modal" id="profileModal">
+        <div class="modal-content profile-modal">
+            <div class="modal-header">
+                <h2>Profile</h2>
+                <button class="close-btn" id="closeProfileModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="profile-header">
+                    <img src="https://via.placeholder.com/120x120/6366f1/ffffff?text=U" alt="Profile" class="profile-avatar">
+                    <div class="profile-info">
+                        <h3>John Designer</h3>
+                        <p class="profession">Fashion Designer</p>
+                        <p class="location">New York, NY</p>
+                        <div class="profile-stats">
+                            <span>247 connections</span>
+                            <span>89 posts</span>
+                        </div>
+                    </div>
+                    <button class="edit-profile-btn">Edit Profile</button>
+                </div>
+                <div class="profile-bio">
+                    <h4>About</h4>
+                    <p>Passionate fashion designer with 8+ years of experience creating innovative designs. Specialized in sustainable fashion and avant-garde collections.</p>
+                </div>
+                <div class="profile-skills">
+                    <h4>Skills & Expertise</h4>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Fashion Design</span>
+                        <span class="skill-tag">Pattern Making</span>
+                        <span class="skill-tag">Sustainable Fashion</span>
+                        <span class="skill-tag">CAD Design</span>
+                        <span class="skill-tag">Fashion Illustration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
